@@ -1,0 +1,3 @@
+C:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build/CMakeFiles/Lab01.dir
+C:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build/CMakeFiles/ZERO_CHECK.dir

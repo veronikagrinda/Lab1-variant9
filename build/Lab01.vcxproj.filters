@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\ConfigManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\EventDispatcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\OrderValidator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\OrderProcessor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\StatisticsCollector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\ReportFactory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\SummaryReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\DetailedReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\CustomerReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\src\PaymentMethodReport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Hp123123\Downloads\oop_course-main\oop_course-main\lab01\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{90FB0EF2-60C1-3500-B1A4-67CC848C7227}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

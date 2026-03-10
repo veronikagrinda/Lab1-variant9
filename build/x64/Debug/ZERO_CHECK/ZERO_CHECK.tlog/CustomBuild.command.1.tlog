@@ -1,0 +1,10 @@
+^C:\USERS\HP123123\DOWNLOADS\OOP_COURSE-MAIN\OOP_COURSE-MAIN\LAB01\BUILD\CMAKEFILES\82C3AB88368EBF895D9FDF0DFBC0B3E7\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01 -BC:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build/Lab01_Variant09.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

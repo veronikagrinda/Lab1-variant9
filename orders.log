@@ -1,0 +1,236 @@
+[Fri Mar 06 17:44:06 2026] System started
+[DEBUG] Config loaded: logFile=orders.log
+[Fri Mar 06 17:44:06 2026] Processing order 1
+[DEBUG] Order customer: Alice Smith
+[ORDER 1] Status changed to: processing
+[Fri Mar 06 17:44:06 2026] Order 1 total with tax: 180.000000
+[DEBUG] Event recorded: order_processed_1
+[Fri Mar 06 17:44:07 2026] Processing order 2
+[DEBUG] Order customer: Bob Jones
+[ORDER 2] Status changed to: processing
+[Fri Mar 06 17:44:07 2026] Order 2 total with tax: 384.600000
+[DEBUG] Event recorded: order_processed_2
+[Fri Mar 06 17:44:07 2026] Processing order 3
+[DEBUG] Order customer: Carol White
+[ORDER 3] Status changed to: processing
+[Fri Mar 06 17:44:07 2026] Order 3 total with tax: 107.988000
+[DEBUG] Event recorded: order_processed_3
+[Fri Mar 06 17:44:07 2026] Processing order 4
+[DEBUG] Order customer: Dave Brown
+[ORDER 4] Status changed to: processing
+[Fri Mar 06 17:44:07 2026] Order 4 total with tax: 540.000000
+[DEBUG] Event recorded: order_processed_4
+[Fri Mar 06 17:44:07 2026] Processing order 5
+[DEBUG] Order customer: Eve Davis
+[ORDER 5] Status changed to: processing
+[Fri Mar 06 17:44:07 2026] Order 5 total with tax: 330.300000
+[DEBUG] Event recorded: order_processed_5
+[ORDER 1] Status changed to: shipped
+[DEBUG] Shipped order 1 to Alice Smith
+[ORDER 3] Status changed to: shipped
+[DEBUG] Shipped order 3 to Carol White
+[DEBUG] Event recorded: orders_shipped
+[ORDER 1] Status changed to: delivered
+[DEBUG] Delivered order 1 to Alice Smith
+[Fri Mar 06 17:44:07 2026] Generated report: summary
+[DEBUG] Report size: 83 bytes
+[Fri Mar 06 17:44:07 2026] Generated report: detailed
+[DEBUG] Report size: 639 bytes
+[Fri Mar 06 17:44:07 2026] Generated report: customer
+[DEBUG] Report size: 171 bytes
+[Fri Mar 06 17:44:07 2026] Generated report: payment
+[DEBUG] Report size: 117 bytes
+[Fri Mar 06 17:44:07 2026] System shutdown
+[Fri Mar 06 17:47:19 2026] System started
+[DEBUG] Config loaded: logFile=orders.log
+[Fri Mar 06 17:47:19 2026] Processing order 1
+[DEBUG] Order customer: Alice Smith
+[ORDER 1] Status changed to: processing
+[Fri Mar 06 17:47:19 2026] Order 1 total with tax: 180.000000
+[DEBUG] Event recorded: order_processed_1
+[Fri Mar 06 17:47:19 2026] Processing order 2
+[DEBUG] Order customer: Bob Jones
+[ORDER 2] Status changed to: processing
+[Fri Mar 06 17:47:19 2026] Order 2 total with tax: 384.600000
+[DEBUG] Event recorded: order_processed_2
+[Fri Mar 06 17:47:19 2026] Processing order 3
+[DEBUG] Order customer: Carol White
+[ORDER 3] Status changed to: processing
+[Fri Mar 06 17:47:19 2026] Order 3 total with tax: 107.988000
+[DEBUG] Event recorded: order_processed_3
+[Fri Mar 06 17:47:19 2026] Processing order 4
+[DEBUG] Order customer: Dave Brown
+[ORDER 4] Status changed to: processing
+[Fri Mar 06 17:47:19 2026] Order 4 total with tax: 540.000000
+[DEBUG] Event recorded: order_processed_4
+[Fri Mar 06 17:47:19 2026] Processing order 5
+[DEBUG] Order customer: Eve Davis
+[ORDER 5] Status changed to: processing
+[Fri Mar 06 17:47:19 2026] Order 5 total with tax: 330.300000
+[DEBUG] Event recorded: order_processed_5
+[ORDER 1] Status changed to: shipped
+[DEBUG] Shipped order 1 to Alice Smith
+[ORDER 3] Status changed to: shipped
+[DEBUG] Shipped order 3 to Carol White
+[DEBUG] Event recorded: orders_shipped
+[ORDER 1] Status changed to: delivered
+[DEBUG] Delivered order 1 to Alice Smith
+[Fri Mar 06 17:47:19 2026] Generated report: summary
+[DEBUG] Report size: 83 bytes
+[Fri Mar 06 17:47:19 2026] Generated report: detailed
+[DEBUG] Report size: 639 bytes
+[Fri Mar 06 17:47:19 2026] Generated report: customer
+[DEBUG] Report size: 171 bytes
+[Fri Mar 06 17:47:19 2026] Generated report: payment
+[DEBUG] Report size: 117 bytes
+[Fri Mar 06 17:47:19 2026] System shutdown
+[Tue Mar 10 20:50:30 2026] [INFO] System started
+[Tue Mar 10 20:50:30 2026] [DEBUG] Config loaded: logFile=orders.log
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SYSTEM_START | default_report=summary
+[Tue Mar 10 20:50:30 2026] [INFO] Processing order 1
+[Tue Mar 10 20:50:30 2026] [DEBUG] Order customer: Alice Smith
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_START | order_id=1
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 1] Status changed to: processing
+[Tue Mar 10 20:50:30 2026] [INFO] Order 1 total with tax and shipping: 190.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] orders_processed=1.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] total_revenue=190.000000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_processed_1
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:50:30 2026] [INFO] Processing order 2
+[Tue Mar 10 20:50:30 2026] [DEBUG] Order customer: Bob Jones
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_START | order_id=2
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 2] Status changed to: processing
+[Tue Mar 10 20:50:30 2026] [INFO] Order 2 total with tax and shipping: 409.600000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] orders_processed=2.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] total_revenue=599.600000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_processed_2
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:50:30 2026] [INFO] Processing order 3
+[Tue Mar 10 20:50:30 2026] [DEBUG] Order customer: Carol White
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_START | order_id=3
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 3] Status changed to: processing
+[Tue Mar 10 20:50:30 2026] [INFO] Order 3 total with tax and shipping: 117.988000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] orders_processed=3.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] total_revenue=717.588000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_processed_3
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:50:30 2026] [INFO] Processing order 4
+[Tue Mar 10 20:50:30 2026] [DEBUG] Order customer: Dave Brown
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_START | order_id=4
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 4] Status changed to: processing
+[Tue Mar 10 20:50:30 2026] [INFO] Order 4 total with tax and shipping: 565.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] orders_processed=4.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] total_revenue=1282.588000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_processed_4
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:50:30 2026] [INFO] Processing order 5
+[Tue Mar 10 20:50:30 2026] [DEBUG] Order customer: Eve Davis
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_START | order_id=5
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 5] Status changed to: processing
+[Tue Mar 10 20:50:30 2026] [INFO] Order 5 total with tax and shipping: 340.300000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] orders_processed=5.000000
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] total_revenue=1622.888000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_processed_5
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SHIP_START | order_id=1
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 1] Status changed to: shipped
+[Tue Mar 10 20:50:30 2026] [DEBUG] Shipped order 1 to Alice Smith
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] shipping_cost=10.000000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_shipped_1
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SHIP_SUCCESS | order_id=1
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SHIP_START | order_id=3
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 3] Status changed to: shipped
+[Tue Mar 10 20:50:30 2026] [DEBUG] Shipped order 3 to Carol White
+[Tue Mar 10 20:50:30 2026] [INFO] [STAT] shipping_cost=10.000000
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_shipped_3
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SHIP_SUCCESS | order_id=3
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] DELIVERY_START | order_id=1
+[Tue Mar 10 20:50:30 2026] [INFO] [ORDER 1] Status changed to: delivered
+[Tue Mar 10 20:50:30 2026] [DEBUG] Delivered order 1 to Alice Smith
+[Tue Mar 10 20:50:30 2026] [DEBUG] Event recorded: order_delivered_1
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] DELIVERY_SUCCESS | customer=Alice Smith
+[Tue Mar 10 20:50:30 2026] [INFO] Generated report: summary
+[Tue Mar 10 20:50:30 2026] [DEBUG] Report size: 98 bytes
+[Tue Mar 10 20:50:30 2026] [INFO] Generated report: detailed
+[Tue Mar 10 20:50:30 2026] [DEBUG] Report size: 779 bytes
+[Tue Mar 10 20:50:30 2026] [INFO] Generated report: customer
+[Tue Mar 10 20:50:30 2026] [DEBUG] Report size: 171 bytes
+[Tue Mar 10 20:50:30 2026] [INFO] Generated report: payment
+[Tue Mar 10 20:50:30 2026] [DEBUG] Report size: 117 bytes
+[Tue Mar 10 20:50:30 2026] [INFO] System shutdown
+[Tue Mar 10 20:50:30 2026] [INFO] [AUDIT] SYSTEM_END | orders_processed=5
+[Tue Mar 10 20:52:39 2026] [INFO] System started
+[Tue Mar 10 20:52:39 2026] [DEBUG] Config loaded: logFile=orders.log
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SYSTEM_START | default_report=summary
+[Tue Mar 10 20:52:39 2026] [INFO] Processing order 1
+[Tue Mar 10 20:52:39 2026] [DEBUG] Order customer: Alice Smith
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_START | order_id=1
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 1] Status changed to: processing
+[Tue Mar 10 20:52:39 2026] [INFO] Order 1 total with tax and shipping: 190.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] orders_processed=1.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] total_revenue=190.000000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_processed_1
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:52:39 2026] [INFO] Processing order 2
+[Tue Mar 10 20:52:39 2026] [DEBUG] Order customer: Bob Jones
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_START | order_id=2
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 2] Status changed to: processing
+[Tue Mar 10 20:52:39 2026] [INFO] Order 2 total with tax and shipping: 409.600000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] orders_processed=2.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] total_revenue=599.600000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_processed_2
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:52:39 2026] [INFO] Processing order 3
+[Tue Mar 10 20:52:39 2026] [DEBUG] Order customer: Carol White
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_START | order_id=3
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 3] Status changed to: processing
+[Tue Mar 10 20:52:39 2026] [INFO] Order 3 total with tax and shipping: 117.988000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] orders_processed=3.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] total_revenue=717.588000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_processed_3
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:52:39 2026] [INFO] Processing order 4
+[Tue Mar 10 20:52:39 2026] [DEBUG] Order customer: Dave Brown
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_START | order_id=4
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 4] Status changed to: processing
+[Tue Mar 10 20:52:39 2026] [INFO] Order 4 total with tax and shipping: 565.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] orders_processed=4.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] total_revenue=1282.588000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_processed_4
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:52:39 2026] [INFO] Processing order 5
+[Tue Mar 10 20:52:39 2026] [DEBUG] Order customer: Eve Davis
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_START | order_id=5
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 5] Status changed to: processing
+[Tue Mar 10 20:52:39 2026] [INFO] Order 5 total with tax and shipping: 340.300000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] orders_processed=5.000000
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] total_revenue=1622.888000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_processed_5
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] PROCESS_END | status=success
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SHIP_START | order_id=1
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 1] Status changed to: shipped
+[Tue Mar 10 20:52:39 2026] [DEBUG] Shipped order 1 to Alice Smith
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] shipping_cost=10.000000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_shipped_1
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SHIP_SUCCESS | order_id=1
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SHIP_START | order_id=3
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 3] Status changed to: shipped
+[Tue Mar 10 20:52:39 2026] [DEBUG] Shipped order 3 to Carol White
+[Tue Mar 10 20:52:39 2026] [INFO] [STAT] shipping_cost=10.000000
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_shipped_3
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SHIP_SUCCESS | order_id=3
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] DELIVERY_START | order_id=1
+[Tue Mar 10 20:52:39 2026] [INFO] [ORDER 1] Status changed to: delivered
+[Tue Mar 10 20:52:39 2026] [DEBUG] Delivered order 1 to Alice Smith
+[Tue Mar 10 20:52:39 2026] [DEBUG] Event recorded: order_delivered_1
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] DELIVERY_SUCCESS | customer=Alice Smith
+[Tue Mar 10 20:52:39 2026] [INFO] Generated report: summary
+[Tue Mar 10 20:52:39 2026] [DEBUG] Report size: 98 bytes
+[Tue Mar 10 20:52:39 2026] [INFO] Generated report: detailed
+[Tue Mar 10 20:52:39 2026] [DEBUG] Report size: 819 bytes
+[Tue Mar 10 20:52:39 2026] [INFO] Generated report: customer
+[Tue Mar 10 20:52:39 2026] [DEBUG] Report size: 171 bytes
+[Tue Mar 10 20:52:39 2026] [INFO] Generated report: payment
+[Tue Mar 10 20:52:39 2026] [DEBUG] Report size: 117 bytes
+[Tue Mar 10 20:52:39 2026] [INFO] System shutdown
+[Tue Mar 10 20:52:39 2026] [INFO] [AUDIT] SYSTEM_END | orders_processed=5

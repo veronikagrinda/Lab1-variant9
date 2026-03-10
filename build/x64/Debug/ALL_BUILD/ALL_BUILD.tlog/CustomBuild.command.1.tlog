@@ -1,0 +1,10 @@
+^C:\USERS\HP123123\DOWNLOADS\OOP_COURSE-MAIN\OOP_COURSE-MAIN\LAB01\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01 -BC:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build --check-stamp-file C:/Users/Hp123123/Downloads/oop_course-main/oop_course-main/lab01/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
